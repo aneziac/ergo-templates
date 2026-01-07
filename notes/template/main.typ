@@ -2,6 +2,11 @@
 #import "@local/superTemplate:0.4.0": *
 #import "@local/ergo-notes:0.1.0": *
 
+#import math_mod:    *
+#import physics_mod: *
+// #import cs_mod:      *
+// #import pstat_mod:   *
+
 #show: ergo-init.with(
   colors: ergo-colors.woodland,
   styles: ergo-styles.tab2
